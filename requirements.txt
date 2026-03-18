@@ -1,0 +1,8 @@
+crewai[google-genai]
+crewai-tools>=0.62.0
+
+ddgs
+
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+PyYAML>=6.0.1

@@ -1,0 +1,49 @@
+# src/agents/tasks.yaml
+research_task:
+  description: >
+    Analyze the user's task: "{task}".
+
+    IMPORTANT:
+    - Use the search tool MAXIMUM 3 times
+    - Each query must be precise and different
+    - Do NOT repeat similar searches
+    - Stop searching once you have enough information
+
+    Do:
+    1. Extract intent
+    2. Find key facts
+    3. Identify examples
+    4. Identify risks
+    5. Propose structure
+
+  expected_output: >
+    Structured research notes with key insights and sources.
+
+writing_task:
+  description: >
+    Based on the research notes, complete the user's task: "{task}".
+
+    Write a strong full draft that solves the task in a practical, clear,
+    and structured way.
+  expected_output: >
+    A complete draft that solves the user's task.
+
+editing_task:
+  description: >
+    Review and improve the draft for clarity, structure, correctness,
+    and usefulness. Remove repetition and improve flow.
+  expected_output: >
+    A polished final version of the answer.
+
+publish_task:
+  description: >
+    Convert the final edited result into clean Markdown.
+
+    Requirements:
+    - Use proper Markdown headings
+    - Use lists where helpful
+    - Use code fences for code
+    - Make the document ready to save directly into an .md file
+    - Do not add explanations outside the final Markdown body
+  expected_output: >
+    A final publish-ready Markdown document.
