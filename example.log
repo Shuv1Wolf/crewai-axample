@@ -1,0 +1,912 @@
+╭───────────────────────────────────────────────────────────────────────── 🚀 Crew Execution Started ──────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Crew Execution Started                                                                                                                                                      │
+│  Name: crew                                                                                                                                                                  │
+│  ID: 5a9d836c-75f8-4db0-ad3d-6c91e3be33e7                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Started                                                                                                                                                                │
+│  Name: Analyze the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                                                     │
+│  IMPORTANT: - Use the search tool MAXIMUM 3 times - Each query must be precise and different - Do NOT repeat similar searches - Stop searching once you have enough          │
+│  information                                                                                                                                                                 │
+│  Do: 1. Extract intent 2. Find key facts 3. Identify examples 4. Identify risks 5. Propose structure                                                                         │
+│                                                                                                                                                                              │
+│  ID: d715a3cb-5588-4298-bc4e-60b0b8687263                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Task: Analyze the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                                                     │
+│  IMPORTANT: - Use the search tool MAXIMUM 3 times - Each query must be precise and different - Do NOT repeat similar searches - Stop searching once you have enough          │
+│  information                                                                                                                                                                 │
+│  Do: 1. Extract intent 2. Find key facts 3. Identify examples 4. Identify risks 5. Propose structure                                                                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:44:26,756 | INFO | root | Gemini: Successfully validated tool 'duck_duck_go_search'
+2026-03-18 16:44:26,756 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:44:26,756 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:44:31,684 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────── 🔧 Tool Execution Started (#1) ───────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Args: {'query': 'CrewAI vs LangGraph future outlook 2026'}                                                                                                                  │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:44:32,064 | INFO | primp | response: https://grokipedia.com/api/typeahead?query=CrewAI+vs+LangGraph+future+outlook+2026&limit=1 200
+2026-03-18 16:44:32,127 | INFO | primp | response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=CrewAI%20vs%20LangGraph%20future%20outlook%202026 200
+2026-03-18 16:44:32,586 | INFO | primp | response: https://www.google.com/search?q=CrewAI+vs+LangGraph+future+outlook+2026&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS 403
+2026-03-18 16:44:33,067 | INFO | primp | response: https://search.yahoo.com/search;_ylt=KwouS02HZh4ZF0FnDijhhJf8;_ylu=qgG9YElzH1QTct7GhA5L5HJF_7QkoJMhPJgGZun-D9_Aa8g?p=CrewAI+vs+LangGraph+future+outlook+2026 200
+Tool duck_duck_go_search executed with result: Title: LangGraph vs CrewAI: Multi-Agent Performance and Cost in ...
+URL: https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/
+Snippet: 5 days ago ·Multi-agent frameworks hit mainstrea...
+╭────────────────────────────────────────────────────────────────────── ✅ Tool Execution Completed (#1) ──────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool Completed                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Output: Title: LangGraph vs CrewAI: Multi-Agent Performance and Cost in ...                                                                                                 │
+│  URL: https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                  │
+│  Snippet: 5 days ago ·Multi-agent frameworks hit mainstream in 2025, and the two most production-deployed options areLangGraph(from LangChain) andCrewAI. In2026both have    │
+│  matured significantly — but they solve the same problem with opposite philosophies.                                                                                         │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: The 2026 AI Agent Framework Decision Guide: LangGraph vs ...                                                                                                         │
+│  URL: https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                              │
+│  Snippet: 3 days ago ·LangGraphfor complexity,CrewAIfor speed, Pydantic AI for stability — each has a clear applicable scenario. The real question isn't "which framework    │
+│  is better" but "how much control does this project need, and how much setup cost are you willing to pay for it?"                                                            │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: AI Agent Frameworks 2026: LangGraph vs CrewAI & More                                                                                                                 │
+│  URL: https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                          │
+│  Snippet: Mar 5,2026·Compare2026AI agent frameworks includingLangGraph,CrewAI, and OpenAI Agents SDK. See benchmarks, code architecture, and selection guides for            │
+│  production.                                                                                                                                                                 │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: CrewAI vs LangGraph 2026 | Comparison Guide | GritPaw                                                                                                                │
+│  URL: https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                      │
+│  Snippet: CrewAIvsLangGraphdetailed comparison for2026. Compare multi-agent frameworks on architecture, flexibility, performance, and production readiness with code         │
+│  examples.                                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: CrewAI vs LangGraph: Which Agent Framework Should You Choose?                                                                                                        │
+│  URL: https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                     │
+│  Snippet: Feb 13,2026·Choosing an agent framework is one of the most important decisions you'll make when building AI applications. The two leading options                  │
+│  in2026areCrewAIandLangGraph—both capable, both different. This guide compares them across architecture, features, use cases, and helps you decide which is right for your   │
+│  project.                                                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+2026-03-18 16:44:33,582 | INFO | root | Gemini: Successfully validated tool 'duck_duck_go_search'
+
+2026-03-18 16:44:33,582 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:44:33,582 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:44:34,509 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────── 🔧 Tool Execution Started (#2) ───────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Args: {'query': 'CrewAI advantages disadvantages 2026'}                                                                                                                     │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:44:34,848 | INFO | primp | response: https://grokipedia.com/api/typeahead?query=CrewAI+advantages+disadvantages+2026&limit=1 200
+2026-03-18 16:44:35,007 | INFO | primp | response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=CrewAI%20advantages%20disadvantages%202026 200
+2026-03-18 16:44:36,034 | INFO | primp | response: https://yandex.ru/search/site/?text=CrewAI%20advantages%20disadvantages%202026&web=1&searchid=5713552&rdrnd=151378&lr=213&redircnt=1773841477.1 200
+Tool duck_duck_go_search executed with result: Title: GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing...
+URL: https://github.com/crewAIInc/crewAI
+Snippet: HowCrewAICompares.CrewAI'sAdvantage:CrewAIcombines autonomous agent inte...
+╭────────────────────────────────────────────────────────────────────── ✅ Tool Execution Completed (#2) ──────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool Completed                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Output: Title: GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing...                                                                                       │
+│  URL: https://github.com/crewAIInc/crewAI                                                                                                                                    │
+│  Snippet: HowCrewAICompares.CrewAI'sAdvantage:CrewAIcombines autonomous agent intelligence with precise workflow control through its unique Crews and Flows architecture.    │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: What iscrewAI? | IBM                                                                                                                                                 │
+│  URL: https://www.ibm.com/think/topics/crew-ai                                                                                                                               │
+│  Snippet: crewAIis an open source multi-agent orchestration framework created by João Moura. This Python-based framework leverages artificial intelligence (AI)              │
+│  collaboration by orchestrating...                                                                                                                                           │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: CrewAIFramework 2025: Complete Review of the... - Latenode Blog                                                                                                      │
+│  URL: https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform     │
+│  Snippet: CrewAIis an AI agent framework designed to enable efficient multi-agent coordination. While it offers impressive capabilities, its effectiveness depends on        │
+│  thoughtful planning and execution.                                                                                                                                          │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: CrewAI: что это такое и как использовать AI-агентов на GitHub?...                                                                                                    │
+│  URL: https://external.software/archives/22586                                                                                                                               │
+│  Snippet: ПреимуществаиспользованияCrewAI: почему это важно для проектов на GitHub. ИспользованиеCrewAIна GitHub предоставляет рядпреимуществ: Автоматизация рутинных        │
+│  задач: Автоматизация проверки кода, анализ pull request, генерация документации.                                                                                            │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: CrewAI: Elevate Collaboration with Advanced... - Subscribed.FYI -2026                                                                                                │
+│  URL: https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                          │
+│  Snippet: Unleashing Collaborative Intelligence.CrewAIreimagines AI agents for engineers, combining robust capabilities with a user-friendly interface. The goal is to       │
+│  provide engineers with the simplicity they need to create wonders in the realm of artificial intelligence.                                                                  │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+2026-03-18 16:44:36,050 | INFO | root | Gemini: Successfully validated tool 'duck_duck_go_search'
+2026-03-18 16:44:36,050 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+
+2026-03-18 16:44:36,050 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:44:39,182 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────── 🔧 Tool Execution Started (#3) ───────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Args: {'query': 'LangGraph advantages disadvantages 2026'}                                                                                                                  │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:44:39,514 | INFO | primp | response: https://grokipedia.com/api/typeahead?query=LangGraph+advantages+disadvantages+2026&limit=1 200
+2026-03-18 16:44:39,707 | INFO | primp | response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=LangGraph%20advantages%20disadvantages%202026 200
+2026-03-18 16:44:41,468 | INFO | primp | response: https://www.mojeek.com/search?q=LangGraph+advantages+disadvantages+2026 200
+Tool duck_duck_go_search executed with result: Title: UTCP Agent - Best AI Tool Finder
+URL: https://bestaitoolfinder.com/utcp-agent/
+Snippet: LangGraphdelivers stateful agent orchestration with 11,700+ GitHub stars and 4.2 million monthly download...
+╭────────────────────────────────────────────────────────────────────── ✅ Tool Execution Completed (#3) ──────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Tool Completed                                                                                                                                                              │
+│  Tool: duck_duck_go_search                                                                                                                                                   │
+│  Output: Title: UTCP Agent - Best AI Tool Finder                                                                                                                             │
+│  URL: https://bestaitoolfinder.com/utcp-agent/                                                                                                                               │
+│  Snippet: LangGraphdelivers stateful agent orchestration with 11,700+ GitHub stars and 4.2 million monthly downloads, offering excellent control and ...                     │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: Mukh.1 - Best AI Tool Finder                                                                                                                                         │
+│  URL: https://bestaitoolfinder.com/mukh-1/                                                                                                                                   │
+│  Snippet: From customer support to DevOps — using LangChain,LangGraph, CrewAI & more. ... 08/01/2026Automation & Workflow                                                    │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: AG-UI - Best AI Tool Finder                                                                                                                                          │
+│  URL: https://bestaitoolfinder.com/ag-ui/                                                                                                                                    │
+│  Snippet: Integrations with frameworks likeLangGraph, CrewAI, and Mastra: Seamlessly integrates with popular AI agent frameworks, accelerating development.                  │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: Graphiti - Best AI Tool Finder                                                                                                                                       │
+│  URL: https://bestaitoolfinder.com/graphiti/                                                                                                                                 │
+│  Snippet: Let ’ s take a look at theadvantagesanddisadvantages. ...LangGraph: Focuses more on flow orchestration than memory management.                                     │
+│                                                                                                                                                                              │
+│  ---                                                                                                                                                                         │
+│  Title: Claude MCP Blog                                                                                                                                                      │
+│  URL: https://www.claube.ai/blog                                                                                                                                             │
+│  Snippet: In this article, we will detail the definition, architecture, working principles,advantagesanddisadvantagesof MCP, and compare it with ...                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+2026-03-18 16:44:41,512 | INFO | root | Gemini: Successfully validated tool 'duck_duck_go_search'
+
+2026-03-18 16:44:41,513 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:44:41,513 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:44:56,247 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Final Answer:                                                                                                                                                               │
+│  ## Сравнение CrewAI и LangGraph в 2026 году: Плюсы и Минусы                                                                                                                 │
+│                                                                                                                                                                              │
+│  ### Введение                                                                                                                                                                │
+│                                                                                                                                                                              │
+│  В 2026 году CrewAI и LangGraph остаются двумя ведущими фреймворками для оркестрации мультиагентных систем искусственного интеллекта. Оба решают проблему координации и      │
+│  взаимодействия ИИ-агентов, но подходят к ней с противоположными философиями, предлагая различные преимущества и недостатки в зависимости от требований проекта.             │
+│                                                                                                                                                                              │
+│  ### Основные Философии и Архитектуры                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **CrewAI:** Ориентирован на скорость и простоту использования, сочетая автономный интеллект агентов с точным контролем рабочего процесса через свою уникальную          │
+│  архитектуру "Crews and Flows". Он стремится предоставить инженерам простоту, необходимую для создания сложных систем ИИ.                                                    │
+│  *   **LangGraph:** Разработан для работы со сложностью, обеспечивая оркестрацию агентов с сохранением состояния (stateful agent orchestration). Он фокусируется на          │
+│  управлении потоком выполнения и предлагает высокий уровень контроля над логикой взаимодействия агентов.                                                                     │
+│                                                                                                                                                                              │
+│  ### CrewAI в 2026 году                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Простота и Скорость Разработки:** CrewAI разработан для быстрого создания и развертывания мультиагентных систем благодаря интуитивно понятному интерфейсу и           │
+│  архитектуре.                                                                                                                                                                │
+│  *   **Автоматизация Задач:** Отлично подходит для автоматизации рутинных задач, таких как проверка кода, анализ запросов на слияние (pull requests) и генерация             │
+│  документации.                                                                                                                                                               │
+│  *   **Четкий Контроль Рабочего Процесса:** Уникальная архитектура "Crews and Flows" позволяет точно определять и контролировать последовательность и взаимодействие         │
+│  агентов.                                                                                                                                                                    │
+│  *   **Фокус на Сотрудничестве:** Поощряет совместную работу агентов для достижения общей цели, имитируя человеческую команду.                                               │
+│  *   **Удобство для Инженеров:** Сочетает надежные возможности с удобным интерфейсом, что делает его привлекательным для инженеров, стремящихся к простоте в разработке ИИ.  │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Зависимость от Планирования:** Эффективность CrewAI сильно зависит от продуманного планирования и выполнения архитектуры агентов и их взаимодействий.                 │
+│  *   **Меньшая Гибкость для Сложных Графов:** По сравнению с LangGraph, может быть менее гибким для создания чрезвычайно сложных и динамических графов состояний.            │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Автоматизация процессов разработки (DevOps).                                                                                                                            │
+│  *   Системы для генерации контента и маркетинга.                                                                                                                            │
+│  *   Автоматизация бизнес-процессов.                                                                                                                                         │
+│  *   Интеллектуальные помощники для выполнения конкретных задач.                                                                                                             │
+│                                                                                                                                                                              │
+│  ### LangGraph в 2026 году                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Высокий Уровень Контроля:** Предоставляет исключительный контроль над потоком выполнения и состоянием агентов, что критически важно для сложных и нелинейных          │
+│  взаимодействий.                                                                                                                                                             │
+│  *   **Оркестрация с Сохранением Состояния (Stateful Orchestration):** Способность управлять состоянием агентов позволяет создавать более сложные и долгосрочные диалоги     │
+│  или процессы.                                                                                                                                                               │
+│  *   **Гибкость для Сложных Сценариев:** Идеально подходит для проектов, требующих высокой степени сложности и динамического изменения поведения агентов.                    │
+│  *   **Интеграция с LangChain:** Являясь частью экосистемы LangChain, LangGraph выигрывает от широкого набора инструментов и интеграций, доступных в LangChain.              │
+│  *   **Фокус на Оркестрации Потоков:** Отлично подходит для определения сложных графов выполнения, где каждый узел может быть агентом или инструментом.                      │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Кривая Обучения:** Может иметь более высокую кривую обучения из-за своей гибкости и акцента на детальном контроле потока.                                             │
+│  *   **Затраты на Настройку:** Для проектов, требующих меньшего контроля, настройка LangGraph может быть более трудоемкой по сравнению с CrewAI.                             │
+│  *   **Меньший Фокус на Памяти:** Некоторые источники указывают, что LangGraph больше фокусируется на оркестрации потоков, чем на управлении памятью, хотя это может быть    │
+│  компенсировано другими компонентами LangChain.                                                                                                                              │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Сложные системы поддержки клиентов с многоэтапными диалогами.                                                                                                           │
+│  *   Автоматизация DevOps с динамическим принятием решений.                                                                                                                  │
+│  *   Исследовательские агенты, требующие сложной логики принятия решений.                                                                                                    │
+│  *   Системы, где требуется детальный контроль над каждым шагом выполнения и состоянием.                                                                                     │
+│                                                                                                                                                                              │
+│  ### Сравнительный Анализ (Ключевые Различия)                                                                                                                                │
+│                                                                                                                                                                              │
+│  | Характеристика          | CrewAI                                      | LangGraph                                       |                                                 │
+│  | :---------------------- | :------------------------------------------ | :---------------------------------------------- |                                                 │
+│  | **Основная Философия**  | Скорость, простота, командная работа        | Сложность, детальный контроль, графы состояний  |                                                 │
+│  | **Архитектура**         | Crews and Flows (команды и потоки)          | Графы состояний (stateful graphs)               |                                                 │
+│  | **Контроль**            | Точный контроль рабочего процесса           | Высокий уровень контроля над потоком и состоянием |                                               │
+│  | **Сложность Проекта**   | Идеально для проектов средней сложности     | Лучше для высокосложных и динамических проектов |                                                 │
+│  | **Кривая Обучения**     | Ниже, более user-friendly                   | Выше, требует понимания графов состояний        |                                                 │
+│  | **Примеры Использования** | Автоматизация рутинных задач, генерация контента | Сложные диалоговые системы, динамический DevOps |                                          │
+│                                                                                                                                                                              │
+│  ### Заключение и Руководство по Выбору                                                                                                                                      │
+│                                                                                                                                                                              │
+│  Выбор между CrewAI и LangGraph в 2026 году зависит от конкретных потребностей вашего проекта:                                                                               │
+│                                                                                                                                                                              │
+│  *   **Выбирайте CrewAI, если:**                                                                                                                                             │
+│      *   Вам нужна быстрая разработка и развертывание мультиагентных систем.                                                                                                 │
+│      *   Ваш проект выигрывает от четко определенных ролей и последовательных рабочих процессов.                                                                             │
+│      *   Вы цените простоту использования и хотите сосредоточиться на высокоуровневой логике агентов.                                                                        │
+│      *   Ваши задачи включают автоматизацию рутинных процессов, где агенты работают в хорошо структурированной команде.                                                      │
+│                                                                                                                                                                              │
+│  *   **Выбирайте LangGraph, если:**                                                                                                                                          │
+│      *   Ваш проект требует высокого уровня контроля над потоком выполнения и состоянием агентов.                                                                            │
+│      *   Вам необходимо создавать сложные, динамические и нелинейные графы взаимодействия агентов.                                                                           │
+│      *   Вы готовы инвестировать в более детальную настройку для достижения максимальной гибкости.                                                                           │
+│      *   Ваши задачи включают сложные диалоговые системы, динамическое принятие решений или исследовательские агенты, где каждый шаг может влиять на будущие состояния.      │
+│                                                                                                                                                                              │
+│  В конечном итоге, вопрос не в том, "какой фреймворк лучше", а в том, "сколько контроля требуется проекту и сколько затрат на настройку вы готовы понести".                  │
+│                                                                                                                                                                              │
+│  ### Источники                                                                                                                                                               │
+│                                                                                                                                                                              │
+│  *   https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                   │
+│  *   https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                               │
+│  *   https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                           │
+│  *   https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                       │
+│  *   https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                      │
+│  *   https://github.com/crewAIInc/crewAI                                                                                                                                     │
+│  *   https://www.ibm.com/think/topics/crew-ai                                                                                                                                │
+│  *   https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform      │
+│  *   https://external.software/archives/22586                                                                                                                                │
+│  *   https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                           │
+│  *   https://bestaitoolfinder.com/utcp-agent/                                                                                                                                │
+│  *   https://bestaitoolfinder.com/mukh-1/                                                                                                                                    │
+│  *   https://bestaitoolfinder.com/ag-ui/                                                                                                                                     │
+│  *   https://bestaitoolfinder.com/graphiti/                                                                                                                                  │
+│  *   https://www.claube.ai/blog                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ─────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Completed                                                                                                                                                              │
+│  Name: Analyze the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                                                     │
+│  IMPORTANT: - Use the search tool MAXIMUM 3 times - Each query must be precise and different - Do NOT repeat similar searches - Stop searching once you have enough          │
+│  information                                                                                                                                                                 │
+│  Do: 1. Extract intent 2. Find key facts 3. Identify examples 4. Identify risks 5. Propose structure                                                                         │
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Started                                                                                                                                                                │
+│  Name: Based on the research notes, complete the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                       │
+│  Write a strong full draft that solves the task in a practical, clear, and structured way.                                                                                   │
+│                                                                                                                                                                              │
+│  ID: 59ee7cb4-a80a-49ee-bf53-64c674e16e9c                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Task: Based on the research notes, complete the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                       │
+│  Write a strong full draft that solves the task in a practical, clear, and structured way.                                                                                   │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:44:56,276 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:44:56,276 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:45:06,150 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Final Answer:                                                                                                                                                               │
+│  ## Сравнение CrewAI и LangGraph в 2026 году: Плюсы и Минусы                                                                                                                 │
+│                                                                                                                                                                              │
+│  ### Введение                                                                                                                                                                │
+│                                                                                                                                                                              │
+│  В 2026 году CrewAI и LangGraph остаются двумя ведущими фреймворками для оркестрации мультиагентных систем искусственного интеллекта. Оба решают проблему координации и      │
+│  взаимодействия ИИ-агентов, но подходят к ней с противоположными философиями, предлагая различные преимущества и недостатки в зависимости от требований проекта.             │
+│                                                                                                                                                                              │
+│  ### Основные Философии и Архитектуры                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **CrewAI:** Ориентирован на скорость и простоту использования, сочетая автономный интеллект агентов с точным контролем рабочего процесса через свою уникальную          │
+│  архитектуру "Crews and Flows". Он стремится предоставить инженерам простоту, необходимую для создания сложных систем ИИ.                                                    │
+│  *   **LangGraph:** Разработан для работы со сложностью, обеспечивая оркестрацию агентов с сохранением состояния (stateful agent orchestration). Он фокусируется на          │
+│  управлении потоком выполнения и предлагает высокий уровень контроля над логикой взаимодействия агентов.                                                                     │
+│                                                                                                                                                                              │
+│  ### CrewAI в 2026 году                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Простота и Скорость Разработки:** CrewAI разработан для быстрого создания и развертывания мультиагентных систем благодаря интуитивно понятному интерфейсу и           │
+│  архитектуре.                                                                                                                                                                │
+│  *   **Автоматизация Задач:** Отлично подходит для автоматизации рутинных задач, таких как проверка кода, анализ запросов на слияние (pull requests) и генерация             │
+│  документации.                                                                                                                                                               │
+│  *   **Четкий Контроль Рабочего Процесса:** Уникальная архитектура "Crews and Flows" позволяет точно определять и контролировать последовательность и взаимодействие         │
+│  агентов.                                                                                                                                                                    │
+│  *   **Фокус на Сотрудничестве:** Поощряет совместную работу агентов для достижения общей цели, имитируя человеческую команду.                                               │
+│  *   **Удобство для Инженеров:** Сочетает надежные возможности с удобным интерфейсом, что делает его привлекательным для инженеров, стремящихся к простоте в разработке ИИ.  │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Зависимость от Планирования:** Эффективность CrewAI сильно зависит от продуманного планирования и выполнения архитектуры агентов и их взаимодействий.                 │
+│  *   **Меньшая Гибкость для Сложных Графов:** По сравнению с LangGraph, может быть менее гибким для создания чрезвычайно сложных и динамических графов состояний.            │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Автоматизация процессов разработки (DevOps).                                                                                                                            │
+│  *   Системы для генерации контента и маркетинга.                                                                                                                            │
+│  *   Автоматизация бизнес-процессов.                                                                                                                                         │
+│  *   Интеллектуальные помощники для выполнения конкретных задач.                                                                                                             │
+│                                                                                                                                                                              │
+│  ### LangGraph в 2026 году                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Высокий Уровень Контроля:** Предоставляет исключительный контроль над потоком выполнения и состоянием агентов, что критически важно для сложных и нелинейных          │
+│  взаимодействий.                                                                                                                                                             │
+│  *   **Оркестрация с Сохранением Состояния (Stateful Orchestration):** Способность управлять состоянием агентов позволяет создавать более сложные и долгосрочные диалоги     │
+│  или процессы.                                                                                                                                                               │
+│  *   **Гибкость для Сложных Сценариев:** Идеально подходит для проектов, требующих высокой степени сложности и динамического изменения поведения агентов.                    │
+│  *   **Интеграция с LangChain:** Являясь частью экосистемы LangChain, LangGraph выигрывает от широкого набора инструментов и интеграций, доступных в LangChain.              │
+│  *   **Фокус на Оркестрации Потоков:** Отлично подходит для определения сложных графов выполнения, где каждый узел может быть агентом или инструментом.                      │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Кривая Обучения:** Может иметь более высокую кривую обучения из-за своей гибкости и акцента на детальном контроле потока.                                             │
+│  *   **Затраты на Настройку:** Для проектов, требующих меньшего контроля, настройка LangGraph может быть более трудоемкой по сравнению с CrewAI.                             │
+│  *   **Меньший Фокус на Памяти:** Некоторые источники указывают, что LangGraph больше фокусируется на оркестрации потоков, чем на управлении памятью, хотя это может быть    │
+│  компенсировано другими компонентами LangChain.                                                                                                                              │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Сложные системы поддержки клиентов с многоэтапными диалогами.                                                                                                           │
+│  *   Автоматизация DevOps с динамическим принятием решений.                                                                                                                  │
+│  *   Исследовательские агенты, требующие сложной логики принятия решений.                                                                                                    │
+│  *   Системы, где требуется детальный контроль над каждым шагом выполнения и состоянием.                                                                                     │
+│                                                                                                                                                                              │
+│  ### Сравнительный Анализ (Ключевые Различия)                                                                                                                                │
+│                                                                                                                                                                              │
+│  | Характеристика          | CrewAI                                      | LangGraph                                       |                                                 │
+│  | :---------------------- | :------------------------------------------ | :---------------------------------------------- |                                                 │
+│  | **Основная Философия**  | Скорость, простота, командная работа        | Сложность, детальный контроль, графы состояний  |                                                 │
+│  | **Архитектура**         | Crews and Flows (команды и потоки)          | Графы состояний (stateful graphs)               |                                                 │
+│  | **Контроль**            | Точный контроль рабочего процесса           | Высокий уровень контроля над потоком и состоянием |                                               │
+│  | **Сложность Проекта**   | Идеально для проектов средней сложности     | Лучше для высокосложных и динамических проектов |                                                 │
+│  | **Кривая Обучения**     | Ниже, более user-friendly                   | Выше, требует понимания графов состояний        |                                                 │
+│  | **Примеры Использования** | Автоматизация рутинных задач, генерация контента | Сложные диалоговые системы, динамический DevOps |                                          │
+│                                                                                                                                                                              │
+│  ### Заключение и Руководство по Выбору                                                                                                                                      │
+│                                                                                                                                                                              │
+│  Выбор между CrewAI и LangGraph в 2026 году зависит от конкретных потребностей вашего проекта:                                                                               │
+│                                                                                                                                                                              │
+│  *   **Выбирайте CrewAI, если:**                                                                                                                                             │
+│      *   Вам нужна быстрая разработка и развертывание мультиагентных систем.                                                                                                 │
+│      *   Ваш проект выигрывает от четко определенных ролей и последовательных рабочих процессов.                                                                             │
+│      *   Вы цените простоту использования и хотите сосредоточиться на высокоуровневой логике агентов.                                                                        │
+│      *   Ваши задачи включают автоматизацию рутинных процессов, где агенты работают в хорошо структурированной команде.                                                      │
+│                                                                                                                                                                              │
+│  *   **Выбирайте LangGraph, если:**                                                                                                                                          │
+│      *   Ваш проект требует высокого уровня контроля над потоком выполнения и состоянием агентов.                                                                            │
+│      *   Вам необходимо создавать сложные, динамические и нелинейные графы взаимодействия агентов.                                                                           │
+│      *   Вы готовы инвестировать в более детальную настройку для достижения максимальной гибкости.                                                                           │
+│      *   Ваши задачи включают сложные диалоговые системы, динамическое принятие решений или исследовательские агенты, где каждый шаг может влиять на будущие состояния.      │
+│                                                                                                                                                                              │
+│  В конечном итоге, вопрос не в том, "какой фреймворк лучше", а в том, "сколько контроля требуется проекту и сколько затрат на настройку вы готовы понести".                  │
+│                                                                                                                                                                              │
+│  ### Источники                                                                                                                                                               │
+│                                                                                                                                                                              │
+│  *   https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                   │
+│  *   https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                               │
+│  *   https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                           │
+│  *   https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                       │
+│  *   https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                      │
+│  *   https://github.com/crewAIInc/crewAI                                                                                                                                     │
+│  *   https://www.ibm.com/think/topics/crew-ai                                                                                                                                │
+│  *   https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform      │
+│  *   https://external.software/archives/22586                                                                                                                                │
+│  *   https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                           │
+│  *   https://bestaitoolfinder.com/utcp-agent/                                                                                                                                │
+│  *   https://bestaitoolfinder.com/mukh-1/                                                                                                                                    │
+│  *   https://bestaitoolfinder.com/ag-ui/                                                                                                                                     │
+│  *   https://bestaitoolfinder.com/graphiti/                                                                                                                                  │
+│  *   https://www.claube.ai/blog                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ─────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Completed                                                                                                                                                              │
+│  Name: Based on the research notes, complete the user's task: "Сравни CrewAI и LangGraph в 2026 с плюсами и минусами".                                                       │
+│  Write a strong full draft that solves the task in a practical, clear, and structured way.                                                                                   │
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Started                                                                                                                                                                │
+│  Name: Review and improve the draft for clarity, structure, correctness, and usefulness. Remove repetition and improve flow.                                                 │
+│                                                                                                                                                                              │
+│  ID: 0a99f127-232f-40bd-a8fc-ae08b331d945                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Task: Review and improve the draft for clarity, structure, correctness, and usefulness. Remove repetition and improve flow.                                                 │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:45:06,177 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:45:06,177 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:45:18,784 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Final Answer:                                                                                                                                                               │
+│  ## Сравнение CrewAI и LangGraph в 2026 году: Плюсы и Минусы                                                                                                                 │
+│                                                                                                                                                                              │
+│  ### Введение                                                                                                                                                                │
+│                                                                                                                                                                              │
+│  В 2026 году CrewAI и LangGraph остаются ведущими фреймворками для оркестрации мультиагентных систем искусственного интеллекта. Оба инструмента предназначены для            │
+│  координации и взаимодействия ИИ-агентов, но подходят к этой задаче с различными фундаментальными философиями, предлагая уникальные преимущества и недостатки в зависимости  │
+│  от специфики проекта.                                                                                                                                                       │
+│                                                                                                                                                                              │
+│  ### Основные Философии и Архитектуры                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **CrewAI:** Ориентирован на скорость разработки и простоту использования. Его архитектура "Crews and Flows" сочетает автономный интеллект агентов с точным контролем    │
+│  рабочего процесса, стремясь предоставить инженерам интуитивно понятный инструмент для создания сложных ИИ-систем.                                                           │
+│  *   **LangGraph:** Разработан для работы со сложными сценариями, обеспечивая оркестрацию агентов с сохранением состояния (stateful agent orchestration). Он предоставляет   │
+│  высокий уровень контроля над потоком выполнения и логикой взаимодействия агентов, что критически важно для комплексных систем.                                              │
+│                                                                                                                                                                              │
+│  ### CrewAI в 2026 году                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Простота и Скорость Разработки:** Благодаря интуитивно понятному интерфейсу и архитектуре, CrewAI позволяет быстро создавать и развертывать мультиагентные системы.   │
+│  *   **Эффективная Автоматизация Задач:** Идеально подходит для автоматизации рутинных процессов, таких как проверка кода, анализ запросов на слияние (pull requests) и      │
+│  генерация документации.                                                                                                                                                     │
+│  *   **Четкий Контроль Рабочего Процесса:** Архитектура "Crews and Flows" обеспечивает точное определение и контроль последовательности и взаимодействия агентов.            │
+│  *   **Фокус на Сотрудничестве:** Поощряет совместную работу агентов для достижения общей цели, имитируя динамику человеческой команды.                                      │
+│  *   **Удобство для Инженеров:** Сочетает мощные возможности с простотой использования, делая его привлекательным для разработчиков, стремящихся к эффективности.            │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Зависимость от Планирования:** Эффективность CrewAI сильно зависит от тщательного предварительного планирования архитектуры агентов и их взаимодействий.              │
+│  *   **Ограниченная Гибкость для Сложных Графов:** Для создания чрезвычайно сложных и динамических графов состояний CrewAI может предложить меньшую гибкость по сравнению с  │
+│  LangGraph.                                                                                                                                                                  │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Автоматизация процессов разработки (DevOps).                                                                                                                            │
+│  *   Системы для генерации контента и маркетинга.                                                                                                                            │
+│  *   Автоматизация бизнес-процессов.                                                                                                                                         │
+│  *   Интеллектуальные помощники для выполнения конкретных, хорошо структурированных задач.                                                                                   │
+│                                                                                                                                                                              │
+│  ### LangGraph в 2026 году                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Высокий Уровень Контроля:** Предоставляет исключительный контроль над потоком выполнения и состоянием агентов, что незаменимо для сложных и нелинейных                │
+│  взаимодействий.                                                                                                                                                             │
+│  *   **Оркестрация с Сохранением Состояния (Stateful Orchestration):** Способность управлять состоянием агентов позволяет создавать более сложные и долгосрочные диалоги     │
+│  или процессы.                                                                                                                                                               │
+│  *   **Гибкость для Сложных Сценариев:** Идеально подходит для проектов, требующих высокой степени сложности и динамического изменения поведения агентов.                    │
+│  *   **Интеграция с LangChain:** Являясь частью экосистемы LangChain, LangGraph выигрывает от широкого набора инструментов и интеграций, доступных в LangChain.              │
+│  *   **Фокус на Оркестрации Потоков:** Отлично подходит для определения сложных графов выполнения, где каждый узел может быть агентом или инструментом.                      │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Кривая Обучения:** Из-за своей гибкости и акцента на детальном контроле потока, LangGraph может иметь более высокую кривую обучения.                                  │
+│  *   **Затраты на Настройку:** Для проектов, требующих меньшего контроля, настройка LangGraph может быть более трудоемкой.                                                   │
+│  *   **Фокус на Потоках:** Хотя LangGraph отлично справляется с оркестрацией потоков, управление памятью может потребовать дополнительных усилий или использования других    │
+│  компонентов LangChain.                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Сложные системы поддержки клиентов с многоэтапными диалогами.                                                                                                           │
+│  *   Автоматизация DevOps с динамическим принятием решений.                                                                                                                  │
+│  *   Исследовательские агенты, требующие сложной логики принятия решений.                                                                                                    │
+│  *   Системы, где требуется детальный контроль над каждым шагом выполнения и состоянием.                                                                                     │
+│                                                                                                                                                                              │
+│  ### Сравнительный Анализ (Ключевые Различия)                                                                                                                                │
+│                                                                                                                                                                              │
+│  | Характеристика          | CrewAI                                      | LangGraph                                       |                                                 │
+│  | :---------------------- | :------------------------------------------ | :---------------------------------------------- |                                                 │
+│  | **Основная Философия**  | Скорость, простота, командная работа        | Сложность, детальный контроль, графы состояний  |                                                 │
+│  | **Архитектура**         | Crews and Flows (команды и потоки)          | Графы состояний (stateful graphs)               |                                                 │
+│  | **Контроль**            | Точный контроль рабочего процесса           | Высокий уровень контроля над потоком и состоянием |                                               │
+│  | **Сложность Проекта**   | Идеально для проектов средней сложности     | Лучше для высокосложных и динамических проектов |                                                 │
+│  | **Кривая Обучения**     | Ниже, более user-friendly                   | Выше, требует понимания графов состояний        |                                                 │
+│  | **Примеры Использования** | Автоматизация рутинных задач, генерация контента | Сложные диалоговые системы, динамический DevOps |                                          │
+│                                                                                                                                                                              │
+│  ### Заключение и Руководство по Выбору                                                                                                                                      │
+│                                                                                                                                                                              │
+│  Выбор между CrewAI и LangGraph в 2026 году должен основываться на конкретных потребностях вашего проекта:                                                                   │
+│                                                                                                                                                                              │
+│  *   **Выбирайте CrewAI, если:**                                                                                                                                             │
+│      *   Приоритетом является быстрая разработка и развертывание мультиагентных систем.                                                                                      │
+│      *   Ваш проект выигрывает от четко определенных ролей и последовательных рабочих процессов.                                                                             │
+│      *   Вы цените простоту использования и хотите сосредоточиться на высокоуровневой логике агентов.                                                                        │
+│      *   Ваши задачи включают автоматизацию рутинных процессов, где агенты работают в хорошо структурированной команде.                                                      │
+│                                                                                                                                                                              │
+│  *   **Выбирайте LangGraph, если:**                                                                                                                                          │
+│      *   Ваш проект требует высокого уровня контроля над потоком выполнения и состоянием агентов.                                                                            │
+│      *   Вам необходимо создавать сложные, динамические и нелинейные графы взаимодействия агентов.                                                                           │
+│      *   Вы готовы инвестировать в более детальную настройку для достижения максимальной гибкости.                                                                           │
+│      *   Ваши задачи включают сложные диалоговые системы, динамическое принятие решений или исследовательские агенты, где каждый шаг может влиять на будущие состояния.      │
+│                                                                                                                                                                              │
+│  В конечном итоге, выбор фреймворка определяется балансом между необходимым уровнем контроля над системой и готовностью к затратам на настройку и обучение.                  │
+│                                                                                                                                                                              │
+│  ### Источники                                                                                                                                                               │
+│                                                                                                                                                                              │
+│  *   https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                   │
+│  *   https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                               │
+│  *   https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                           │
+│  *   https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                       │
+│  *   https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                      │
+│  *   https://github.com/crewAIInc/crewAI                                                                                                                                     │
+│  *   https://www.ibm.com/think/topics/crew-ai                                                                                                                                │
+│  *   https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform      │
+│  *   https://external.software/archives/22586                                                                                                                                │
+│  *   https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                           │
+│  *   https://bestaitoolfinder.com/utcp-agent/                                                                                                                                │
+│  *   https://bestaitoolfinder.com/mukh-1/                                                                                                                                    │
+│  *   https://bestaitoolfinder.com/ag-ui/                                                                                                                                     │
+│  *   https://bestaitoolfinder.com/graphiti/                                                                                                                                  │
+│  *   https://www.claube.ai/blog                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ─────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Completed                                                                                                                                                              │
+│  Name: Review and improve the draft for clarity, structure, correctness, and usefulness. Remove repetition and improve flow.                                                 │
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 📋 Task Started ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Started                                                                                                                                                                │
+│  Name: Convert the final edited result into clean Markdown.                                                                                                                  │
+│  Requirements: - Use proper Markdown headings - Use lists where helpful - Use code fences for code - Make the document ready to save directly into an .md file - Do not add  │
+│  explanations outside the final Markdown body                                                                                                                                │
+│                                                                                                                                                                              │
+│  ID: 50fa2df3-fe80-4252-b27c-f9e4637299d3                                                                                                                                    │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── 🤖 Agent Started ──────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Task: Convert the final edited result into clean Markdown.                                                                                                                  │
+│  Requirements: - Use proper Markdown headings - Use lists where helpful - Use code fences for code - Make the document ready to save directly into an .md file - Do not add  │
+│  explanations outside the final Markdown body                                                                                                                                │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+2026-03-18 16:45:18,808 | INFO | root | Gemini: Successfully validated tool 'delegate_work_to_coworker'
+2026-03-18 16:45:18,808 | INFO | root | Gemini: Successfully validated tool 'ask_question_to_coworker'
+2026-03-18 16:45:32,353 | INFO | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+╭─────────────────────────────────────────────────────────────────────────── ✅ Agent Final Answer ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│  Final Answer:                                                                                                                                                               │
+│  ## Сравнение CrewAI и LangGraph в 2026 году: Плюсы и Минусы                                                                                                                 │
+│                                                                                                                                                                              │
+│  ### Введение                                                                                                                                                                │
+│                                                                                                                                                                              │
+│  В 2026 году CrewAI и LangGraph остаются ведущими фреймворками для оркестрации мультиагентных систем искусственного интеллекта. Оба инструмента предназначены для            │
+│  координации и взаимодействия ИИ-агентов, но подходят к этой задаче с различными фундаментальными философиями, предлагая уникальные преимущества и недостатки в зависимости  │
+│  от специфики проекта.                                                                                                                                                       │
+│                                                                                                                                                                              │
+│  ### Основные Философии и Архитектуры                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **CrewAI:** Ориентирован на скорость разработки и простоту использования. Его архитектура "Crews and Flows" сочетает автономный интеллект агентов с точным контролем    │
+│  рабочего процесса, стремясь предоставить инженерам интуитивно понятный инструмент для создания сложных ИИ-систем.                                                           │
+│  *   **LangGraph:** Разработан для работы со сложными сценариями, обеспечивая оркестрацию агентов с сохранением состояния (stateful agent orchestration). Он предоставляет   │
+│  высокий уровень контроля над потоком выполнения и логикой взаимодействия агентов, что критически важно для комплексных систем.                                              │
+│                                                                                                                                                                              │
+│  ### CrewAI в 2026 году                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Простота и Скорость Разработки:** Благодаря интуитивно понятному интерфейсу и архитектуре, CrewAI позволяет быстро создавать и развертывать мультиагентные системы.   │
+│  *   **Эффективная Автоматизация Задач:** Идеально подходит для автоматизации рутинных процессов, таких как проверка кода, анализ запросов на слияние (pull requests) и      │
+│  генерация документации.                                                                                                                                                     │
+│  *   **Четкий Контроль Рабочего Процесса:** Архитектура "Crews and Flows" обеспечивает точное определение и контроль последовательности и взаимодействия агентов.            │
+│  *   **Фокус на Сотрудничестве:** Поощряет совместную работу агентов для достижения общей цели, имитируя динамику человеческой команды.                                      │
+│  *   **Удобство для Инженеров:** Сочетает мощные возможности с простотой использования, делая его привлекательным для разработчиков, стремящихся к эффективности.            │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Зависимость от Планирования:** Эффективность CrewAI сильно зависит от тщательного предварительного планирования архитектуры агентов и их взаимодействий.              │
+│  *   **Ограниченная Гибкость для Сложных Графов:** Для создания чрезвычайно сложных и динамических графов состояний CrewAI может предложить меньшую гибкость по сравнению с  │
+│  LangGraph.                                                                                                                                                                  │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Автоматизация процессов разработки (DevOps).                                                                                                                            │
+│  *   Системы для генерации контента и маркетинга.                                                                                                                            │
+│  *   Автоматизация бизнес-процессов.                                                                                                                                         │
+│  *   Интеллектуальные помощники для выполнения конкретных, хорошо структурированных задач.                                                                                   │
+│                                                                                                                                                                              │
+│  ### LangGraph в 2026 году                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Высокий Уровень Контроля:** Предоставляет исключительный контроль над потоком выполнения и состоянием агентов, что незаменимо для сложных и нелинейных                │
+│  взаимодействий.                                                                                                                                                             │
+│  *   **Оркестрация с Сохранением Состояния (Stateful Orchestration):** Способность управлять состоянием агентов позволяет создавать более сложные и долгосрочные диалоги     │
+│  или процессы.                                                                                                                                                               │
+│  *   **Гибкость для Сложных Сценариев:** Идеально подходит для проектов, требующих высокой степени сложности и динамического изменения поведения агентов.                    │
+│  *   **Интеграция с LangChain:** Являясь частью экосистемы LangChain, LangGraph выигрывает от широкого набора инструментов и интеграций, доступных в LangChain.              │
+│  *   **Фокус на Оркестрации Потоков:** Отлично подходит для определения сложных графов выполнения, где каждый узел может быть агентом или инструментом.                      │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Кривая Обучения:** Из-за своей гибкости и акцента на детальном контроле потока, LangGraph может иметь более высокую кривую обучения.                                  │
+│  *   **Затраты на Настройку:** Для проектов, требующих меньшего контроля, настройка LangGraph может быть более трудоемкой.                                                   │
+│  *   **Фокус на Потоках:** Хотя LangGraph отлично справляется с оркестрацией потоков, управление памятью может потребовать дополнительных усилий или использования других    │
+│  компонентов LangChain.                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Сложные системы поддержки клиентов с многоэтапными диалогами.                                                                                                           │
+│  *   Автоматизация DevOps с динамическим принятием решений.                                                                                                                  │
+│  *   Исследовательские агенты, требующие сложной логики принятия решений.                                                                                                    │
+│  *   Системы, где требуется детальный контроль над каждым шагом выполнения и состоянием.                                                                                     │
+│                                                                                                                                                                              │
+│  ### Сравнительный Анализ (Ключевые Различия)                                                                                                                                │
+│                                                                                                                                                                              │
+│  | Характеристика          | CrewAI                                      | LangGraph                                       |                                                 │
+│  | :---------------------- | :------------------------------------------ | :---------------------------------------------- |                                                 │
+│  | **Основная Философия**  | Скорость, простота, командная работа        | Сложность, детальный контроль, графы состояний  |                                                 │
+│  | **Архитектура**         | Crews and Flows (команды и потоки)          | Графы состояний (stateful graphs)               |                                                 │
+│  | **Контроль**            | Точный контроль рабочего процесса           | Высокий уровень контроля над потоком и состоянием |                                               │
+│  | **Сложность Проекта**   | Идеально для проектов средней сложности     | Лучше для высокосложных и динамических проектов |                                                 │
+│  | **Кривая Обучения**     | Ниже, более user-friendly                   | Выше, требует понимания графов состояний        |                                                 │
+│  | **Примеры Использования** | Автоматизация рутинных задач, генерация контента | Сложные диалоговые системы, динамический DevOps |                                          │
+│                                                                                                                                                                              │
+│  ### Заключение и Руководство по Выбору                                                                                                                                      │
+│                                                                                                                                                                              │
+│  Выбор между CrewAI и LangGraph в 2026 году должен основываться на конкретных потребностях вашего проекта:                                                                   │
+│                                                                                                                                                                              │
+│  *   **Выбирайте CrewAI, если:**                                                                                                                                             │
+│      *   Приоритетом является быстрая разработка и развертывание мультиагентных систем.                                                                                      │
+│      *   Ваш проект выигрывает от четко определенных ролей и последовательных рабочих процессов.                                                                             │
+│      *   Вы цените простоту использования и хотите сосредоточиться на высокоуровневой логике агентов.                                                                        │
+│      *   Ваши задачи включают автоматизацию рутинных процессов, где агенты работают в хорошо структурированной команде.                                                      │
+│                                                                                                                                                                              │
+│  *   **Выбирайте LangGraph, если:**                                                                                                                                          │
+│      *   Ваш проект требует высокого уровня контроля над потоком выполнения и состоянием агентов.                                                                            │
+│      *   Вам необходимо создавать сложные, динамические и нелинейные графы взаимодействия агентов.                                                                           │
+│      *   Вы готовы инвестировать в более детальную настройку для достижения максимальной гибкости.                                                                           │
+│      *   Ваши задачи включают сложные диалоговые системы, динамическое принятие решений или исследовательские агенты, где каждый шаг может влиять на будущие состояния.      │
+│                                                                                                                                                                              │
+│  В конечном итоге, выбор фреймворка определяется балансом между необходимым уровнем контроля над системой и готовностью к затратам на настройку и обучение.                  │
+│                                                                                                                                                                              │
+│  ### Источники                                                                                                                                                               │
+│                                                                                                                                                                              │
+│  *   https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                   │
+│  *   https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                               │
+│  *   https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                           │
+│  *   https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                       │
+│  *   https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                      │
+│  *   https://github.com/crewAIInc/crewAI                                                                                                                                     │
+│  *   https://www.ibm.com/think/topics/crew-ai                                                                                                                                │
+│  *   https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform      │
+│  *   https://external.software/archives/22586                                                                                                                                │
+│  *   https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                           │
+│  *   https://bestaitoolfinder.com/utcp-agent/                                                                                                                                │
+│  *   https://bestaitoolfinder.com/mukh-1/                                                                                                                                    │
+│  *   https://bestaitoolfinder.com/ag-ui/                                                                                                                                     │
+│  *   https://bestaitoolfinder.com/graphiti/                                                                                                                                  │
+│  *   https://www.claube.ai/blog                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────── 📋 Task Completion ─────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Task Completed                                                                                                                                                              │
+│  Name: Convert the final edited result into clean Markdown.                                                                                                                  │
+│  Requirements: - Use proper Markdown headings - Use lists where helpful - Use code fences for code - Make the document ready to save directly into an .md file - Do not add  │
+│  explanations outside the final Markdown body                                                                                                                                │
+│                                                                                                                                                                              │
+│  Agent: Crew Manager                                                                                                                                                         │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────── Crew Completion ───────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                              │
+│  Crew Execution Completed                                                                                                                                                    │
+│  Name: crew                                                                                                                                                                  │
+│  ID: 5a9d836c-75f8-4db0-ad3d-6c91e3be33e7                                                                                                                                    │
+│  Final Output: ## Сравнение CrewAI и LangGraph в 2026 году: Плюсы и Минусы                                                                                                   │
+│                                                                                                                                                                              │
+│  ### Введение                                                                                                                                                                │
+│                                                                                                                                                                              │
+│  В 2026 году CrewAI и LangGraph остаются ведущими фреймворками для оркестрации мультиагентных систем искусственного интеллекта. Оба инструмента предназначены для            │
+│  координации и взаимодействия ИИ-агентов, но подходят к этой задаче с различными фундаментальными философиями, предлагая уникальные преимущества и недостатки в зависимости  │
+│  от специфики проекта.                                                                                                                                                       │
+│                                                                                                                                                                              │
+│  ### Основные Философии и Архитектуры                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **CrewAI:** Ориентирован на скорость разработки и простоту использования. Его архитектура "Crews and Flows" сочетает автономный интеллект агентов с точным контролем    │
+│  рабочего процесса, стремясь предоставить инженерам интуитивно понятный инструмент для создания сложных ИИ-систем.                                                           │
+│  *   **LangGraph:** Разработан для работы со сложными сценариями, обеспечивая оркестрацию агентов с сохранением состояния (stateful agent orchestration). Он предоставляет   │
+│  высокий уровень контроля над потоком выполнения и логикой взаимодействия агентов, что критически важно для комплексных систем.                                              │
+│                                                                                                                                                                              │
+│  ### CrewAI в 2026 году                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Простота и Скорость Разработки:** Благодаря интуитивно понятному интерфейсу и архитектуре, CrewAI позволяет быстро создавать и развертывать мультиагентные системы.   │
+│  *   **Эффективная Автоматизация Задач:** Идеально подходит для автоматизации рутинных процессов, таких как проверка кода, анализ запросов на слияние (pull requests) и      │
+│  генерация документации.                                                                                                                                                     │
+│  *   **Четкий Контроль Рабочего Процесса:** Архитектура "Crews and Flows" обеспечивает точное определение и контроль последовательности и взаимодействия агентов.            │
+│  *   **Фокус на Сотрудничестве:** Поощряет совместную работу агентов для достижения общей цели, имитируя динамику человеческой команды.                                      │
+│  *   **Удобство для Инженеров:** Сочетает мощные возможности с простотой использования, делая его привлекательным для разработчиков, стремящихся к эффективности.            │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Зависимость от Планирования:** Эффективность CrewAI сильно зависит от тщательного предварительного планирования архитектуры агентов и их взаимодействий.              │
+│  *   **Ограниченная Гибкость для Сложных Графов:** Для создания чрезвычайно сложных и динамических графов состояний CrewAI может предложить меньшую гибкость по сравнению с  │
+│  LangGraph.                                                                                                                                                                  │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Автоматизация процессов разработки (DevOps).                                                                                                                            │
+│  *   Системы для генерации контента и маркетинга.                                                                                                                            │
+│  *   Автоматизация бизнес-процессов.                                                                                                                                         │
+│  *   Интеллектуальные помощники для выполнения конкретных, хорошо структурированных задач.                                                                                   │
+│                                                                                                                                                                              │
+│  ### LangGraph в 2026 году                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  **Плюсы (Преимущества):**                                                                                                                                                   │
+│                                                                                                                                                                              │
+│  *   **Высокий Уровень Контроля:** Предоставляет исключительный контроль над потоком выполнения и состоянием агентов, что незаменимо для сложных и нелинейных                │
+│  взаимодействий.                                                                                                                                                             │
+│  *   **Оркестрация с Сохранением Состояния (Stateful Orchestration):** Способность управлять состоянием агентов позволяет создавать более сложные и долгосрочные диалоги     │
+│  или процессы.                                                                                                                                                               │
+│  *   **Гибкость для Сложных Сценариев:** Идеально подходит для проектов, требующих высокой степени сложности и динамического изменения поведения агентов.                    │
+│  *   **Интеграция с LangChain:** Являясь частью экосистемы LangChain, LangGraph выигрывает от широкого набора инструментов и интеграций, доступных в LangChain.              │
+│  *   **Фокус на Оркестрации Потоков:** Отлично подходит для определения сложных графов выполнения, где каждый узел может быть агентом или инструментом.                      │
+│                                                                                                                                                                              │
+│  **Минусы (Недостатки/Соображения):**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   **Кривая Обучения:** Из-за своей гибкости и акцента на детальном контроле потока, LangGraph может иметь более высокую кривую обучения.                                  │
+│  *   **Затраты на Настройку:** Для проектов, требующих меньшего контроля, настройка LangGraph может быть более трудоемкой.                                                   │
+│  *   **Фокус на Потоках:** Хотя LangGraph отлично справляется с оркестрацией потоков, управление памятью может потребовать дополнительных усилий или использования других    │
+│  компонентов LangChain.                                                                                                                                                      │
+│                                                                                                                                                                              │
+│  **Типичные Сценарии Использования:**                                                                                                                                        │
+│                                                                                                                                                                              │
+│  *   Сложные системы поддержки клиентов с многоэтапными диалогами.                                                                                                           │
+│  *   Автоматизация DevOps с динамическим принятием решений.                                                                                                                  │
+│  *   Исследовательские агенты, требующие сложной логики принятия решений.                                                                                                    │
+│  *   Системы, где требуется детальный контроль над каждым шагом выполнения и состоянием.                                                                                     │
+│                                                                                                                                                                              │
+│  ### Сравнительный Анализ (Ключевые Различия)                                                                                                                                │
+│                                                                                                                                                                              │
+│  | Характеристика          | CrewAI                                      | LangGraph                                       |                                                 │
+│  | :---------------------- | :------------------------------------------ | :---------------------------------------------- |                                                 │
+│  | **Основная Философия**  | Скорость, простота, командная работа        | Сложность, детальный контроль, графы состояний  |                                                 │
+│  | **Архитектура**         | Crews and Flows (команды и потоки)          | Графы состояний (stateful graphs)               |                                                 │
+│  | **Контроль**            | Точный контроль рабочего процесса           | Высокий уровень контроля над потоком и состоянием |                                               │
+│  | **Сложность Проекта**   | Идеально для проектов средней сложности     | Лучше для высокосложных и динамических проектов |                                                 │
+│  | **Кривая Обучения**     | Ниже, более user-friendly                   | Выше, требует понимания графов состояний        |                                                 │
+│  | **Примеры Использования** | Автоматизация рутинных задач, генерация контента | Сложные диалоговые системы, динамический DevOps |                                          │
+│                                                                                                                                                                              │
+│  ### Заключение и Руководство по Выбору                                                                                                                                      │
+│                                                                                                                                                                              │
+│  Выбор между CrewAI и LangGraph в 2026 году должен основываться на конкретных потребностях вашего проекта:                                                                   │
+│                                                                                                                                                                              │
+│  *   **Выбирайте CrewAI, если:**                                                                                                                                             │
+│      *   Приоритетом является быстрая разработка и развертывание мультиагентных систем.                                                                                      │
+│      *   Ваш проект выигрывает от четко определенных ролей и последовательных рабочих процессов.                                                                             │
+│      *   Вы цените простоту использования и хотите сосредоточиться на высокоуровневой логике агентов.                                                                        │
+│      *   Ваши задачи включают автоматизацию рутинных процессов, где агенты работают в хорошо структурированной команде.                                                      │
+│                                                                                                                                                                              │
+│  *   **Выбирайте LangGraph, если:**                                                                                                                                          │
+│      *   Ваш проект требует высокого уровня контроля над потоком выполнения и состоянием агентов.                                                                            │
+│      *   Вам необходимо создавать сложные, динамические и нелинейные графы взаимодействия агентов.                                                                           │
+│      *   Вы готовы инвестировать в более детальную настройку для достижения максимальной гибкости.                                                                           │
+│      *   Ваши задачи включают сложные диалоговые системы, динамическое принятие решений или исследовательские агенты, где каждый шаг может влиять на будущие состояния.      │
+│                                                                                                                                                                              │
+│  В конечном итоге, выбор фреймворка определяется балансом между необходимым уровнем контроля над системой и готовностью к затратам на настройку и обучение.                  │
+│                                                                                                                                                                              │
+│  ### Источники                                                                                                                                                               │
+│                                                                                                                                                                              │
+│  *   https://markaicode.com/vs/langgraph-vs-crewai-multi-agent-production/                                                                                                   │
+│  *   https://dev.to/linou518/the-2026-ai-agent-framework-decision-guide-langgraph-vs-crewai-vs-pydantic-ai-b2h                                                               │
+│  *   https://letsdatascience.com/blog/ai-agent-frameworks-compared                                                                                                           │
+│  *   https://gritpaw.com/tutorials/crewai-vs-langgraph                                                                                                                       │
+│  *   https://agentmemo.ai/blog/crewai-vs-langgraph.html                                                                                                                      │
+│  *   https://github.com/crewAIInc/crewAI                                                                                                                                     │
+│  *   https://www.ibm.com/think/topics/crew-ai                                                                                                                                │
+│  *   https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform      │
+│  *   https://external.software/archives/22586                                                                                                                                │
+│  *   https://subscribed.fyi/blog/crewai-elevate-collaboration-with-advanced-multi-agent-framework/                                                                           │
+│  *   https://bestaitoolfinder.com/utcp-agent/                                                                                                                                │
+│  *   https://bestaitoolfinder.com/mukh-1/                                                                                                                                    │
+│  *   https://bestaitoolfinder.com/ag-ui/                                                                                                                                     │
+│  *   https://bestaitoolfinder.com/graphiti/                                                                                                                                  │
+│  *   https://www.claube.ai/blog                                                                                                                                              │
+│                                                                                                                                                                              │
+│                                                                                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
